@@ -1,0 +1,2 @@
+# .github
+Sapenta organizasyon profili
